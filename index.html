@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio – Titouan Reboux, BTS SIO option SLAM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<!-- Les couleurs et la mise en page se changent dans css/style.css -->
+</head>
+<body>
+
+<div class="page">
+  <nav aria-label="Navigation principale">
+    <a href="#parcours">Parcours</a>
+    <a href="#projets">Projets</a>
+    <a href="#code">Code</a>
+    <a href="#competences">Compétences</a>
+    <a href="#veille">Veille</a>
+    <a href="#synthese">Tableau E5</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header class="hero">
+    <p class="statut">BTS SIO option SLAM · 2e année</p>
+    <h1>Je suis Titouan Reboux, étudiant en BTS SIO option SLAM au lycée Félix Le Dantec.</h1>
+    <p>
+      Je fais du développement web et d’applications. Sur cette page il y a mes projets de première année
+      (trois AP et mon stage chez SWARCO), mes compétences et mon tableau de synthèse pour l’épreuve E5.
+    </p>
+    <p><a href="#synthese">Télécharger le tableau E5</a> · <a href="#contact">Me contacter</a></p>
+  </header>
+</div>
+
+<!-- ============ PARCOURS ============ -->
+<section id="parcours">
+  <div class="page">
+    <h2>Mon parcours</h2>
+
+    <article class="release">
+      <div class="tag"><span class="annee">2025 – 2026</span></div>
+      <div>
+        <h3>BTS SIO, première année</h3>
+        <p>Trois projets en groupe (AP1, AP2, AP3) et un stage de première année chez SWARCO, près de Saint-Brieuc, en juin 2026.</p>
+      </div>
+    </article>
+
+    <article class="release">
+      <div class="tag"><span class="annee">2026 – 2027</span></div>
+      <div>
+        <h3>BTS SIO, deuxième année</h3>
+        <p>Année en cours, avec la préparation des épreuves de la session 2027. <span class="todo">Ajoute ton stage de 2e année quand il sera fixé.</span></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ PROJETS ============ -->
+<section id="projets">
+  <div class="page">
+    <h2>Projets</h2>
+
+    <article class="release">
+      <div class="tag">AP1<span>Sept – Déc 2025</span></div>
+      <div>
+        <h3>Site sur le métier d’ingénieur cybersécurité</h3>
+        <p>Projet en trinôme : un site qui présente le métier (ce qu’on y fait, les compétences, les études, le salaire).</p>
+        <ul class="pile" aria-label="Technologies utilisées">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Trello</li><li>Drive</li>
+        </ul>
+        <dl>
+          <dt>Ma part</dt>
+          <dd>On s’est organisés à trois avec Trello, un Drive et des documents partagés. Le site est fait en HTML / CSS avec un peu de JavaScript (la taille de l’image qui change).</dd>
+          <dt>Enuaro</dt>
+          <dd>En parallèle, projet Enuaro côté réseau : hébergement web, script de consultation du site, DNS, switch et routeur.</dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="release">
+      <div class="tag">AP2<span>Déc 2025 – Fév 2026</span></div>
+      <div>
+        <h3>Panorama des métiers après un BTS SIO</h3>
+        <p>Site avec un espace contributeur : on peut proposer un nouveau métier, qui est ensuite accepté ou refusé.</p>
+        <ul class="pile" aria-label="Technologies utilisées">
+          <li>PHP</li><li>MySQL</li><li>Bootstrap</li><li>Docker Compose</li><li>Git</li>
+        </ul>
+        <dl>
+          <dt>Ma part</dt>
+          <dd>La page d’accueil du contributeur, le formulaire de soumission d’un métier, l’ajout dans la base de données, et les pages des soumissions acceptées, refusées et en attente.</dd>
+          <dt>Données</dt>
+          <dd>Base MySQL avec les tables article, catégorie et internaute.</dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="release">
+      <div class="tag">AP3<span>Avr – Mai 2026</span></div>
+      <div>
+        <h3>Site du lycée : gestion des animations</h3>
+        <p>Les élèves s’inscrivent aux animations du lycée. Il y a un espace par rôle : élève, intervenant, vie scolaire, gestion des animations et administrateur.</p>
+        <ul class="pile" aria-label="Technologies utilisées">
+          <li>PHP</li><li>MySQL (PDO)</li><li>HTML / CSS</li><li>libsodium</li>
+        </ul>
+        <dl>
+          <dt>Ma part</dt>
+          <dd><span class="todo">J’ai surtout travaillé sur l’espace intervenant : faire l’appel, modifier une animation, voir les statistiques. (Vérifie que c’est bien ta partie et corrige si besoin.)</span></dd>
+          <dt>Sécurité</dt>
+          <dd>Mots de passe hachés, sessions, requêtes préparées, et données personnelles chiffrées avec libsodium pour le RGPD.</dd>
+          <dt>Données</dt>
+          <dd>Base MySQL avec 8 tables (animation, inscription, inscrit, animateur, lieu, thème, statut, administration).</dd>
+        </dl>
+        <img src="img/ap3-accueil-lycee.webp" alt="Page d’accueil du site du lycée" width="480" loading="lazy">
+      </div>
+    </article>
+
+    <article class="release">
+      <div class="tag">Stage<span>Juin 2026</span></div>
+      <div>
+        <h3>Stage de première année chez SWARCO</h3>
+        <p>Stage dans l’équipe de développement (R&amp;D), près de Saint-Brieuc, sur les logiciels PrioTool et PrioMonitoring. Ils servent à régler et à surveiller un système de priorité des bus aux carrefours. Il y avait une réunion R&amp;D tous les lundis à 10 h 30 pour parler de la semaine passée et de la semaine à venir.</p>
+        <ul class="pile" aria-label="Technologies utilisées">
+          <li>Angular</li><li>TypeScript</li><li>RxJS</li><li>Bootstrap</li><li>Dygraphs</li><li>Git</li>
+        </ul>
+        <dl>
+          <dt>Ma part</dt>
+          <dd><span class="todo">Le mode clair / sombre de PrioTool, l’amélioration de l’affichage des logs (journal des approches) et la page de graphiques de PrioMonitoring (CPU, RAM, température, tension, consommation de données). Vérifie que c’est bien ta partie et ajoute tes dates exactes.</span></dd>
+          <dt>Appris</dt>
+          <dd>Découvrir Angular et travailler avec Git. J’ai aussi lu des documents de l’entreprise sur le processus de développement et sur le V2X.</dd>
+        </dl>
+        <div class="captures">
+          <figure><img src="img/stage-journal-approches.webp" alt="Journal des approches dans PrioMonitoring" loading="lazy"><figcaption>Journal des approches</figcaption></figure>
+          <figure><img src="img/stage-graphiques.webp" alt="Graphiques de tension et de consommation de données" loading="lazy"><figcaption>Graphiques : tension et consommation de données</figcaption></figure>
+          <figure><img src="img/stage-etats-techniques.webp" alt="Page des états techniques d’un équipement" loading="lazy"><figcaption>États techniques d’un équipement</figcaption></figure>
+          <figure><img src="img/stage-mode-sombre.webp" alt="PrioTool en mode sombre" loading="lazy"><figcaption>PrioTool en mode sombre</figcaption></figure>
+        </div>
+        <p class="note">Captures publiées avec l’accord de l’entreprise. Le code du stage n’est pas publié.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ CODE ============ -->
+<section id="code">
+  <div class="page">
+    <h2>Un extrait de code</h2>
+    <p>Extrait de l’AP3, dans l’espace intervenant : pour faire l’appel, on remet toutes les présences à 0, puis on met à 1 celles des élèves cochés.</p>
+<pre class="code"><code>// on met bien tout à 0
+$sql = "UPDATE inscription
+    SET presence = 0
+    WHERE id_animation=?";
+$stmt = $pdo-&gt;prepare($sql);
+$result = $stmt-&gt;execute([$id_animation]);
+
+// puis à 1 pour les présents
+$sql = "UPDATE inscription
+    SET presence = 1
+    WHERE id_animation=? AND id_inscrit IN ($in)";</code></pre>
+  </div>
+</section>
+
+<!-- ============ COMPETENCES ============ -->
+<section id="competences">
+  <div class="page">
+    <h2>Compétences</h2>
+    <div class="modules">
+      <div>
+        <h3>Développement</h3>
+        <ul>
+          <li>HTML, CSS, JavaScript</li>
+          <li>PHP</li>
+          <li>TypeScript avec Angular (vu en stage)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Données</h3>
+        <ul>
+          <li>SQL et MySQL</li>
+          <li>PDO et requêtes préparées</li>
+          <li>Chiffrement des données (RGPD)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Outils et équipe</h3>
+        <ul>
+          <li>Git et GitHub</li>
+          <li>Docker Compose</li>
+          <li>Trello, Drive, travail en trinôme</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VEILLE ============ -->
+<section id="veille">
+  <div class="page">
+    <h2>Veille technologique</h2>
+    <p><span class="todo">Écris ici le sujet que tu suis (par exemple la cybersécurité ou le développement web), pourquoi, et tes sources : sites, newsletters, comptes à suivre.</span></p>
+  </div>
+</section>
+
+<!-- ============ SYNTHESE E5 ============ -->
+<section id="synthese">
+  <div class="page">
+    <h2>Tableau de synthèse E5</h2>
+    <p>Voici mon tableau de synthèse pour l’épreuve E5 (session 2027), avec les réalisations et les compétences du bloc 1 qui vont avec.</p>
+    <a class="bouton" href="docs/Tableau-de-synthese-E5.xlsx" download>Télécharger le tableau (.xlsx)</a>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact">
+  <div class="page">
+    <h2>Contact</h2>
+    <p>
+      <a href="mailto:ton.email@exemple.fr" class="todo">ton.email@exemple.fr</a><br>
+      <a href="#" class="todo">GitHub</a> · <a href="#" class="todo">LinkedIn</a>
+    </p>
+  </div>
+</section>
+
+<div class="page">
+  <footer>
+    Titouan Reboux · Portfolio BTS SIO option SLAM · Dernière mise à jour : décembre 2026
+  </footer>
+</div>
+
+</body>
+</html>
