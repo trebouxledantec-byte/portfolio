@@ -1,2 +1,0 @@
-Mets ici tes images (captures d'écran de projets, photo, logos).
-Exemple dans index.html : <img src="img/capture-projet1.png" alt="Capture du projet 1">
