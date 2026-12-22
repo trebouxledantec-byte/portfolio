@@ -18,7 +18,6 @@
     <a href="#projets">Projets</a>
     <a href="#code">Code</a>
     <a href="#competences">Compétences</a>
-    <a href="#veille">Veille</a>
     <a href="#synthese">Tableau E5</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -43,7 +42,7 @@
       <div class="tag"><span class="annee">2025 – 2026</span></div>
       <div>
         <h3>BTS SIO, première année</h3>
-        <p>Trois projets en groupe (AP1, AP2, AP3) et un stage de première année chez SWARCO, près de Saint-Brieuc, en juin 2026.</p>
+        <p>Trois projets (AP1, AP2, AP3) et un stage de première année chez SWARCO, près de Saint-Brieuc, en juin 2026.</p>
       </div>
     </article>
 
@@ -51,7 +50,7 @@
       <div class="tag"><span class="annee">2026 – 2027</span></div>
       <div>
         <h3>BTS SIO, deuxième année</h3>
-        <p>Année en cours, avec la préparation des épreuves de la session 2027. <span class="todo">Ajoute ton stage de 2e année quand il sera fixé.</span></p>
+        <p>Année en cours, avec la préparation des épreuves de la session 2027.</p>
       </div>
     </article>
   </div>
@@ -66,16 +65,10 @@
       <div class="tag">AP1<span>Sept – Déc 2025</span></div>
       <div>
         <h3>Site sur le métier d’ingénieur cybersécurité</h3>
-        <p>Projet en trinôme : un site qui présente le métier (ce qu’on y fait, les compétences, les études, le salaire).</p>
+        <p>Un site pour présenter le métier : ce qu’on y fait, les compétences, les études et le salaire. Je l’ai fait seul.</p>
         <ul class="pile" aria-label="Technologies utilisées">
-          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Trello</li><li>Drive</li>
+          <li>HTML</li><li>CSS</li><li>JavaScript</li>
         </ul>
-        <dl>
-          <dt>Ma part</dt>
-          <dd>On s’est organisés à trois avec Trello, un Drive et des documents partagés. Le site est fait en HTML / CSS avec un peu de JavaScript (la taille de l’image qui change).</dd>
-          <dt>Enuaro</dt>
-          <dd>En parallèle, projet Enuaro côté réseau : hébergement web, script de consultation du site, DNS, switch et routeur.</dd>
-        </dl>
       </div>
     </article>
 
@@ -102,13 +95,15 @@
         <h3>Site du lycée : gestion des animations</h3>
         <p>Les élèves s’inscrivent aux animations du lycée. Il y a un espace par rôle : élève, intervenant, vie scolaire, gestion des animations et administrateur.</p>
         <ul class="pile" aria-label="Technologies utilisées">
-          <li>PHP</li><li>MySQL (PDO)</li><li>HTML / CSS</li><li>libsodium</li>
+          <li>PHP</li><li>MySQL (PDO)</li><li>HTML / CSS</li><li>libsodium</li><li>Trello</li>
         </ul>
         <dl>
           <dt>Ma part</dt>
           <dd><span class="todo">J’ai surtout travaillé sur l’espace intervenant : faire l’appel, modifier une animation, voir les statistiques. (Vérifie que c’est bien ta partie et corrige si besoin.)</span></dd>
           <dt>Sécurité</dt>
           <dd>Mots de passe hachés, sessions, requêtes préparées, et données personnelles chiffrées avec libsodium pour le RGPD.</dd>
+          <dt>Organisation</dt>
+          <dd>On a utilisé Trello pour répartir les tâches.</dd>
           <dt>Données</dt>
           <dd>Base MySQL avec 8 tables (animation, inscription, inscrit, animateur, lieu, thème, statut, administration).</dd>
         </dl>
@@ -187,18 +182,10 @@ $sql = "UPDATE inscription
         <ul>
           <li>Git et GitHub</li>
           <li>Docker Compose</li>
-          <li>Trello, Drive, travail en trinôme</li>
+          <li>Trello (AP3), travail en équipe</li>
         </ul>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- ============ VEILLE ============ -->
-<section id="veille">
-  <div class="page">
-    <h2>Veille technologique</h2>
-    <p><span class="todo">Écris ici le sujet que tu suis (par exemple la cybersécurité ou le développement web), pourquoi, et tes sources : sites, newsletters, comptes à suivre.</span></p>
   </div>
 </section>
 
@@ -208,6 +195,26 @@ $sql = "UPDATE inscription
     <h2>Tableau de synthèse E5</h2>
     <p>Voici mon tableau de synthèse pour l’épreuve E5 (session 2027), avec les réalisations et les compétences du bloc 1 qui vont avec.</p>
     <a class="bouton" href="docs/Tableau-de-synthese-E5.xlsx" download>Télécharger le tableau (.xlsx)</a>
+    <div class="defilement">
+      <table>
+        <thead>
+          <tr><th>Réalisation</th><th>Période</th><th>Compétences</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>AP1 Enuaro : hébergement web, DNS, switch, routeur</td><td>Sept – Déc 2025</td><td>Gérer le patrimoine informatique</td></tr>
+          <tr><td>AP1 Site sur le métier d’ingénieur cybersécurité</td><td>Sept – Déc 2025</td><td>Travailler en mode projet, Mettre à disposition un service</td></tr>
+          <tr><td>AP2 Docker Compose</td><td>Jan – Mai 2026</td><td>Gérer le patrimoine informatique, Présence en ligne</td></tr>
+          <tr><td>AP2 Portfolio GitHub</td><td>Jan – Mai 2026</td><td>Incidents et demandes, Développement professionnel</td></tr>
+          <tr><td>AP2 Panorama des métiers : espace contributeur</td><td>Déc 2025 – Fév 2026</td><td>Gérer le patrimoine informatique, Présence en ligne, Mode projet</td></tr>
+          <tr><td>AP3 Site du lycée : gestion des animations (Trello)</td><td>Avr – Mai 2026</td><td>Gérer le patrimoine informatique, Présence en ligne, Mode projet</td></tr>
+          <tr><td>AP3 Protection des données (RGPD)</td><td>Avr – Mai 2026</td><td>Gérer le patrimoine informatique</td></tr>
+          <tr><td>Stage SWARCO : Git</td><td>Juin 2026</td><td>Développement professionnel</td></tr>
+          <tr><td>Stage SWARCO : page de graphiques de supervision (PrioMonitoring)</td><td>Juin 2026</td><td>Incidents et demandes, Présence en ligne</td></tr>
+          <tr><td>Stage SWARCO : journal des approches (affichage des logs)</td><td>Juin 2026</td><td>Incidents et demandes, Présence en ligne</td></tr>
+          <tr><td>Stage SWARCO : réunions R&amp;D et documents internes</td><td>Juin 2026</td><td>Mode projet, Développement professionnel</td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 </section>
 
@@ -215,10 +222,7 @@ $sql = "UPDATE inscription
 <section id="contact">
   <div class="page">
     <h2>Contact</h2>
-    <p>
-      <a href="mailto:ton.email@exemple.fr" class="todo">ton.email@exemple.fr</a><br>
-      <a href="#" class="todo">GitHub</a> · <a href="#" class="todo">LinkedIn</a>
-    </p>
+    <p><span class="todo">À compléter plus tard (adresse mail, GitHub, LinkedIn).</span></p>
   </div>
 </section>
 
